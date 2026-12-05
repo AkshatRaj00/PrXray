@@ -1,9 +1,9 @@
 {
   "engine": "PR-XRay Sentinel Gatekeeper",
   "status": "OPERATIONAL",
-  "last_sync_utc": "2026-12-04T13:23:15.008487+00:00",
+  "last_sync_utc": "2026-12-05T06:19:58.817763+00:00",
   "ast_rule_version": "2026.4.1",
-  "telemetry_signature": "fdf5b64e1aa18497271e20631506324aff85fb5f6585a66c7176e748dc570784",
+  "telemetry_signature": "a6e3978f374a9909273a1d0242fd725abf6bad5649ba8b5941a976183609691b",
   "worker_health": {
     "webgpu_adapter": "ready",
     "shannon_entropy_gate": "active",
