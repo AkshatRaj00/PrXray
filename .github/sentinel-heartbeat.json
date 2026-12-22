@@ -1,12 +1,9 @@
 {
-  "engine": "PR-XRay Sentinel Gatekeeper",
-  "status": "OPERATIONAL",
-  "last_sync_utc": "2026-12-21T04:15:26.320822+00:00",
-  "ast_rule_version": "2026.4.1",
-  "telemetry_signature": "6ae076d649524f67f58d9da8c0c26f06d55fc937c57f696a4ab1619b1826f9cb",
-  "worker_health": {
-    "webgpu_adapter": "ready",
-    "shannon_entropy_gate": "active",
-    "ast_taint_checker": "active"
-  }
+  "engine": "PR-XRay Autonomous Sentinel",
+  "status": "HEALTHY",
+  "last_verified_utc": "2026-12-22T05:38:22Z",
+  "commit_sha": "e54743944e1cf89b2dd55db3c053bf78cab2bb1d",
+  "environment": "Production V8 Wasm SIMD128",
+  "maintainer": "OnePersonAI Systems Lab",
+  "verified_by": "github-actions[bot]"
 }
